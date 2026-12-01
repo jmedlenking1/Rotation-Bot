@@ -201,3 +201,20 @@ class Scorecard(unittest.TestCase):
         self.assertIn("+1.67%", text)      # Plan A 9000 -> 9150
         self.assertIn("-1.61%", text)      # Plan A drawdown 9300 -> 9150
         self.assertIn("Too early", text)
+
+
+class CpiYoyTest(unittest.TestCase):
+    def test_missing_year_ago_month_steps_back(self):
+        from rotation_bot.data import cpi_yoy_from_rows
+        # October 2025 was never published, so October 2026 has no year-ago value
+        rows = [("2025-08-01", 320.0), ("2025-09-01", 321.0), ("2025-11-01", 323.0),
+                ("2026-08-01", 330.0), ("2026-09-01", 331.0), ("2026-10-01", 332.0)]
+        d, v = cpi_yoy_from_rows(rows)
+        self.assertEqual(d, "2026-09-01")
+        self.assertAlmostEqual(v, (331.0 / 321.0 - 1) * 100)
+
+    def test_normal_month(self):
+        from rotation_bot.data import cpi_yoy_from_rows
+        d, v = cpi_yoy_from_rows([("2025-11-01", 323.0), ("2026-11-01", 333.0)])
+        self.assertEqual(d, "2026-11-01")
+        self.assertAlmostEqual(v, (333.0 / 323.0 - 1) * 100)

@@ -5,7 +5,7 @@ Benchmarks:
   Leading basket - each day, hold the sector ETFs that were LEADING at the prior close, equal weight
                    ("would simply buying the leading sector funds have done as well?")
 Criteria to start copying the bot with real money (agreed Oct 19, 2026):
-  1. At least 2 months (42 trading days) of practice trading
+  1. At least 2 months (42 trading days) of practice trading (extended to 56 on Nov 30, 2026; see MIN_DAYS)
   2. Beats SPY over the same period
   3. Beats the leading-sector basket over the same period
   4. Worst drawdown is one Jacob says he could sit through with real money
@@ -13,7 +13,9 @@ Criteria to start copying the bot with real money (agreed Oct 19, 2026):
 import json
 import os
 
-MIN_DAYS = 42
+# 42 agreed on Oct 19, 2026, plus 14 to make up for Nov 10-27, 2026, when a missing CPI month
+# blocked all new entries (Jacob approved the extension on Nov 30, 2026).
+MIN_DAYS = 56
 
 
 def _load(path, default):

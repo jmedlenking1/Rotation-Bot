@@ -62,6 +62,20 @@ def fred_latest(series_id):
     return None, None
 
 
+def cpi_yoy_from_rows(rows):
+    """(date, CPI YoY %) for the newest month that has a year-ago value.
+    rows = [(YYYY-MM-DD, value), ...] oldest -> newest.
+    Some months were never published (October 2025, cancelled by the government shutdown), so the
+    newest month can lack a year-ago value. Then step back to the newest month that has one,
+    instead of returning None (which blocked every new entry from Nov 10, 2026)."""
+    by_date = dict(rows)
+    for d, v in reversed(rows):
+        prev = by_date.get("%d%s" % (int(d[:4]) - 1, d[4:]))
+        if prev:
+            return d, (v / prev - 1) * 100
+    return (rows[-1][0], None) if rows else (None, None)
+
+
 def cpi_yoy():
     text = _get(FRED_CSV + "CPIAUCSL")
     rows = []
@@ -70,9 +84,7 @@ def cpi_yoy():
             rows.append((d, float(v)))
         except ValueError:
             pass
-    d, v = rows[-1]
-    prev = dict(rows).get("%d%s" % (int(d[:4]) - 1, d[4:]))
-    return (d, (v / prev - 1) * 100) if prev else (d, None)
+    return cpi_yoy_from_rows(rows)
 
 
 def macro():
