@@ -1,5 +1,18 @@
 {
-  "divergence": {},
+  "divergence": {
+    "CHTR": {
+      "active": false,
+      "trimmed": false
+    },
+    "CMCSA": {
+      "active": false,
+      "trimmed": false
+    },
+    "TTWO": {
+      "active": false,
+      "trimmed": false
+    }
+  },
   "exits": {
     "AMGN": "2026-11-18",
     "APA": "2026-11-04",

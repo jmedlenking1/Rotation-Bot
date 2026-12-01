@@ -1,7 +1,15 @@
 {
   "divergence": {
+    "CHTR": {
+      "active": false,
+      "trimmed": false
+    },
     "REGN": {
       "active": true,
+      "trimmed": false
+    },
+    "XLC": {
+      "active": false,
       "trimmed": false
     }
   },
