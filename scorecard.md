@@ -4,13 +4,13 @@
 
 | | Return | Worst drawdown |
 | --- | --- | --- |
-| Plan A (stocks) | -6.74% | -8.91% |
-| Plan B (70/30) | -10.27% | -11.47% |
+| Plan A (stocks) | -6.92% | -9.08% |
+| Plan B (70/30) | -10.31% | -11.50% |
 | SPY (hold) | -3.60% | -10.66% |
 | Leading-sector basket | -0.65% | -4.88% |
 
 ## Copy-trading checklist
-- **Plan A:** ❌ 56+ trading days, ❌ beats SPY, ❌ beats leading basket. Worst drawdown -8.9%: could you sit through that with real money?
+- **Plan A:** ❌ 56+ trading days, ❌ beats SPY, ❌ beats leading basket. Worst drawdown -9.1%: could you sit through that with real money?
 - **Plan B:** ❌ 56+ trading days, ❌ beats SPY, ❌ beats leading basket. Worst drawdown -11.5%: could you sit through that with real money?
 
 Too early to judge. Keep practicing.
