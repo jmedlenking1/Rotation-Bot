@@ -4,9 +4,9 @@
 
 | | Return | Worst drawdown |
 | --- | --- | --- |
-| Plan A (stocks) | -4.97% | -9.07% |
-| Plan B (70/30) | -8.85% | -11.90% |
-| SPY (hold) | -9.49% | -10.66% |
+| Plan A (stocks) | -4.95% | -9.07% |
+| Plan B (70/30) | -8.70% | -11.90% |
+| SPY (hold) | -9.22% | -10.66% |
 | Leading-sector basket | -2.25% | -6.41% |
 
 ## Copy-trading checklist
