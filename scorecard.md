@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Plan A (stocks) | -5.06% | -9.07% |
 | Plan B (70/30) | -9.28% | -11.90% |
-| SPY (hold) | -6.20% | -10.94% |
+| SPY (hold) | -6.51% | -10.94% |
 | Leading-sector basket | -2.25% | -6.41% |
 
 ## Copy-trading checklist
