@@ -1,12 +1,12 @@
 # Bot scorecard
 
-2026-10-19 to 2026-12-16, 40 trading days (goal: 56).
+2026-10-19 to 2026-12-17, 41 trading days (goal: 56).
 
 | | Return | Worst drawdown |
 | --- | --- | --- |
-| Plan A (stocks) | -5.15% | -9.07% |
-| Plan B (70/30) | -9.51% | -11.90% |
-| SPY (hold) | -9.20% | -10.94% |
+| Plan A (stocks) | -5.06% | -9.07% |
+| Plan B (70/30) | -9.28% | -11.90% |
+| SPY (hold) | -6.20% | -10.94% |
 | Leading-sector basket | -2.25% | -6.41% |
 
 ## Copy-trading checklist
