@@ -5,7 +5,7 @@
 | | Return | Worst drawdown |
 | --- | --- | --- |
 | Plan A (stocks) | -4.79% | -9.07% |
-| Plan B (70/30) | -9.27% | -11.90% |
+| Plan B (70/30) | -9.16% | -11.90% |
 | SPY (hold) | -4.57% | -10.94% |
 | Leading-sector basket | -2.25% | -6.41% |
 
