@@ -7,6 +7,10 @@
     "REGN": {
       "active": true,
       "trimmed": false
+    },
+    "XLC": {
+      "active": false,
+      "trimmed": false
     }
   },
   "exits": {

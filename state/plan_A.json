@@ -3,6 +3,14 @@
     "CHTR": {
       "active": false,
       "trimmed": false
+    },
+    "META": {
+      "active": false,
+      "trimmed": false
+    },
+    "TKO": {
+      "active": true,
+      "trimmed": false
     }
   },
   "exits": {
