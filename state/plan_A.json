@@ -1,8 +1,8 @@
 {
   "divergence": {
     "CHTR": {
-      "active": false,
-      "trimmed": false
+      "active": true,
+      "trimmed": true
     },
     "META": {
       "active": false,
